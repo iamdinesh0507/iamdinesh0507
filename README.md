@@ -1,38 +1,47 @@
+<div align="center">
+
 <a href="https://dinesh-portfolio-seven-gilt.vercel.app/">
-  <img src="assets/banner.svg" width="100%" alt="Dinesh N — Full Stack Software Engineer">
+  <img src="assets/banner.svg" width="720" alt="Dinesh N — Full Stack Software Engineer">
 </a>
 
 <br>
 
 <a href="https://dinesh-portfolio-seven-gilt.vercel.app/">
-  <img src="assets/links.svg" width="100%" alt="Portfolio, Jopana, Hospilab, Email">
+  <img src="assets/links.svg" width="720" alt="Portfolio, Jopana, Hospilab, Email">
 </a>
 
+<br><br>
+
+<img src="assets/title-about.svg" width="720" alt="01 About">
 <br>
+<img src="assets/terminal.svg" width="720" alt="Hospilab Technology runtime summary">
 
-<img src="assets/title-about.svg" width="100%" alt="01 About">
-<img src="assets/terminal.svg" width="100%" alt="Hospilab Technology runtime summary">
+<br><br>
 
+<img src="assets/title-recognition.svg" width="720" alt="02 Impact">
 <br>
+<img src="assets/metrics.svg" width="720" alt="500+ MAU, 35+ REST APIs, -30% latency, -40% fetches">
 
-<img src="assets/title-recognition.svg" width="100%" alt="02 Impact">
-<img src="assets/metrics.svg" width="100%" alt="500+ MAU, 35+ REST APIs, -30% latency, -40% fetches">
+<br><br>
 
+<img src="assets/title-work.svg" width="720" alt="03 Selected Work">
 <br>
-
-<img src="assets/title-work.svg" width="100%" alt="03 Projects">
 <a href="https://www.jopana.in/">
-  <img src="assets/projects.svg" width="100%" alt="Jopana Home Care, Hospilab Portal, Jopana Academy">
+  <img src="assets/projects.svg" width="720" alt="Jopana Home Care, Hospilab Portal, Jopana Academy">
 </a>
 
+<br><br>
+
+<img src="assets/title-toolkit.svg" width="720" alt="04 Toolkit">
 <br>
+<img src="assets/stack.svg" width="720" alt="Client, Server, Data, Cloud">
 
-<img src="assets/title-toolkit.svg" width="100%" alt="04 Stack">
-<img src="assets/stack.svg" width="100%" alt="Client, Server, Data, Cloud">
+<br><br>
 
+<img src="assets/title-connect.svg" width="720" alt="05 Connect">
 <br>
-
-<img src="assets/title-connect.svg" width="100%" alt="05 Connect">
 <a href="mailto:iamdinesh0507@gmail.com">
-  <img src="assets/footer.svg" width="100%" alt="Dinesh N — Built for production">
+  <img src="assets/footer.svg" width="720" alt="Dinesh N — Built for production">
 </a>
+
+</div>

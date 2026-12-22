@@ -1,73 +1,61 @@
 <div align="center">
 
-<!-- Header Banner (dark obsidian + acid lime to match your portfolio) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070708,100:141810&height=170&section=header&text=Dinesh%20N&fontSize=52&fontColor=d4f845&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%E2%80%A2%20Bengaluru,%20India&descAlignY=60&descSize=16&descColor=e4e4e7" width="100%" />
+<!-- Editorial SVG Banner (crisp typography + subtle telemetry grid) -->
+<a href="https://dinesh-portfolio-seven-gilt.vercel.app/">
+  <img
+    width="100%"
+    alt="Dinesh N — Full Stack Software Engineer"
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:070708,50:0d0f0a,100:070708&height=185&section=header&text=DINESH%20N.&fontSize=58&fontColor=d4f845&fontAlignY=44&desc=SYSTEMS-MINDED%20FULL%20STACK%20ENGINEER%20%E2%80%A2%20BENGALURU%2C%20IN&descAlignY=73&descSize=13&descColor=a1a1aa"
+  />
+</a>
 
-<!-- Quick Links -->
-<p align="center">
-  <a href="https://dinesh-portfolio-seven-gilt.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-d4f845?style=for-the-badge&logo=vercel&logoColor=070708" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:iamdinesh0507@gmail.com">
-    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=d4f845" alt="Email" />
-  </a>
-</p>
+<br />
+
+<!-- Minimalist Pill Row -->
+<a href="https://dinesh-portfolio-seven-gilt.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-d4f845?style=for-the-badge&labelColor=0d0d0f&color=d4f845" alt="Live Portfolio" />
+</a>
+<a href="https://www.jopana.in/">
+  <img src="https://img.shields.io/badge/JOPANA-f4f3ef?style=for-the-badge&labelColor=141417&color=27272a" alt="Jopana" />
+</a>
+<a href="https://hospilab.in/">
+  <img src="https://img.shields.io/badge/HOSPILAB-f4f3ef?style=for-the-badge&labelColor=141417&color=27272a" alt="Hospilab" />
+</a>
+<a href="mailto:iamdinesh0507@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-d4f845?style=for-the-badge&labelColor=0d0d0f&color=18181b" alt="Email" />
+</a>
 
 </div>
 
----
+<br />
 
-### About Me
+> **Shipping durable web &amp; mobile architecture** across healthcare, diagnostics, and EdTech — TypeScript, Next.js, React Native, Node.js, PostgreSQL, and MongoDB.
 
-I build **production web and mobile platforms** across healthcare, diagnostics, and EdTech — from normalized PostgreSQL schemas and REST APIs to Next.js and React Native apps.
+<table>
+  <tr>
+    <td align="center" width="25%"><b>500+</b><br/><sub>MAU &amp; Lab Orders/Mo</sub></td>
+    <td align="center" width="25%"><b>35+</b><br/><sub>REST APIs Shipped</sub></td>
+    <td align="center" width="25%"><b>-30%</b><br/><sub>API Latency</sub></td>
+    <td align="center" width="25%"><b>-40%</b><br/><sub>Redundant Fetches</sub></td>
+  </tr>
+</table>
 
-- **Currently:** Full Stack Developer at **Hospilab Technology** (Bengaluru)
-- **Scale:** 500+ MAU healthcare marketplace • 35+ REST APIs • 500+ monthly lab orders
-- **Focus:** System design, API performance, RBAC, and clean UI engineering
+<br />
 
----
+### Selected Systems
 
-### Featured Systems
+| # | System | Architecture &amp; Scope | Link |
+| :- | :--- | :--- | :-: |
+| `01` | **Jopana Home Healthcare** | Consumer web, provider portal, admin &amp; mobile (`Next.js`, `React Native`, `PostgreSQL`, `Kysely`, `AWS S3`) | [Visit](https://www.jopana.in/) |
+| `02` | **Hospilab Diagnostics Portal** | Role-segregated lab workflows &amp; digital reports (`MongoDB`, `Express`, `React`, `Node.js`, `Docker`) | [Visit](https://hospilab.in/) |
+| `03` | **Jopana Academy** | Modular course delivery, onboarding &amp; payments (`Next.js`, `TypeScript`, `PostgreSQL`) | [Visit](https://jopanaedutech.com/) |
 
-| Project | What It Does | Stack |
-| --- | --- | --- |
-| [**Jopana Home Healthcare**](https://www.jopana.in/) | Two-sided healthcare platform (web, provider portal, admin & mobile) with dispatch & OTP verification | `Next.js` `React Native` `Node.js` `PostgreSQL` |
-| [**Hospilab Diagnostics**](https://hospilab.in/) | Lab booking, test workflows, and digital report delivery for diagnostic centers | `MongoDB` `Express` `React` `Node.js` `AWS S3` |
-| [**Jopana Academy**](https://jopanaedutech.com/) | Course delivery, onboarding, enrollment & payment workflows across 15+ modules | `Next.js` `TypeScript` `PostgreSQL` `REST APIs` |
+<br />
 
----
+### Stack Index
 
-### Tech Stack
-
-**Languages & Frontend**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-**Backend & Databases**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-**Cloud & Tools**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
----
-
-### GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iamdinesh0507&show_icons=true&hide_border=true&bg_color=0d0d0f&title_color=d4f845&icon_color=d4f845&text_color=e4e4e7" alt="Dinesh's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamdinesh0507&layout=compact&hide_border=true&bg_color=0d0d0f&title_color=d4f845&text_color=e4e4e7" alt="Top Languages" />
-</div>
+```text
+CLIENT    Next.js · React.js · React Native · Expo · Tailwind CSS · TanStack Query · Zustand
+SERVER    Node.js · Express.js · REST · OpenAPI · Zod · JWT / OAuth 2.0 · RBAC
+DATA      PostgreSQL · MongoDB · Supabase · Kysely
+SHIP & AI AWS (S3, EC2) · Docker · GitHub Actions · Vercel · Cloudinary · Claude Code · Copilot

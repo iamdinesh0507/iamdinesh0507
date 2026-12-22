@@ -1,9 +1,26 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 164" width="760" height="164">
-  <rect width="760" height="164" rx="16" fill="#0d0e12" stroke="#d4f845" stroke-opacity="0.35" stroke-width="2"/>
-  <text x="28" y="54" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="25" font-weight="700">&gt; Hospilab Technology · Bengaluru</text>
-  <text x="28" y="98" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="23" font-weight="700">&gt; Production apps, APIs &amp; mobile</text>
-  <text x="28" y="138" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">&gt; Zero-downtime SQL, auth &amp; cloud</text>
-  <rect x="442" y="118" width="14" height="24" fill="#d4f845">
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 142" width="900" height="142">
+  <rect width="900" height="142" rx="14" fill="#0d0e12" stroke="#d4f845" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="28" cy="28" r="5" fill="#3f3f46"/>
+  <circle cx="46" cy="28" r="5" fill="#3f3f46"/>
+  <circle cx="64" cy="28" r="5" fill="#d4f845"/>
+  <text x="88" y="33" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2">SYSTEM // RUNTIME PROFILE</text>
+  <g fill="#d4f845">
+    <rect x="28" y="64" width="6" height="40" rx="3">
+      <animate attributeName="height" values="16;48;22;40;16" dur="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="86;60;80;66;86" dur="2.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="42" y="58" width="6" height="52" rx="3">
+      <animate attributeName="height" values="26;54;18;42;26" dur="1.7s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="78;56;88;66;78" dur="1.7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="56" y="68" width="6" height="32" rx="3">
+      <animate attributeName="height" values="18;38;48;22;18" dur="2.3s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="84;68;60;80;84" dur="2.3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="88" y="80" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="600">&gt; Full Stack Engineer at Hospilab Technology</text>
+  <text x="88" y="114" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">&gt; Next.js · React Native · Node · PostgreSQL · Docker</text>
+  <rect x="706" y="98" width="10" height="20" fill="#d4f845">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 </svg>

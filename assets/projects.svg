@@ -1,17 +1,26 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 456" width="760" height="456">
-  <rect x="0" y="0"   width="760" height="138" rx="16" fill="#0d0e12" stroke="#d4f845" stroke-width="2"/>
-  <rect x="0" y="0"   width="12"  height="138" rx="6"  fill="#d4f845"/>
-  <text x="34" y="42"  fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="800">01 · JOPANA HOME CARE</text>
-  <text x="34" y="84"  fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="32" font-weight="800">Booking, Dispatch &amp; Payouts</text>
-  <text x="34" y="118" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">Next.js · RN · PostgreSQL · AWS S3</text>
-  <rect x="0" y="159" width="760" height="138" rx="16" fill="#0d0e12" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
-  <rect x="0" y="159" width="12"  height="138" rx="6"  fill="#d4f845"/>
-  <text x="34" y="201" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="800">02 · HOSPILAB PORTAL</text>
-  <text x="34" y="243" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="32" font-weight="800">Diagnostics &amp; Lab Reports</text>
-  <text x="34" y="277" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">MongoDB · Express · React · Docker</text>
-  <rect x="0" y="318" width="760" height="138" rx="16" fill="#0d0e12" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
-  <rect x="0" y="318" width="12"  height="138" rx="6"  fill="#d4f845"/>
-  <text x="34" y="360" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="800">03 · JOPANA ACADEMY</text>
-  <text x="34" y="402" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="32" font-weight="800">Courses, Auth &amp; Payments</text>
-  <text x="34" y="436" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">Next.js · TypeScript · PostgreSQL</text>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 366" width="900" height="366">
+  <g transform="translate(0, 0)">
+    <rect width="900" height="110" rx="14" fill="#0d0e12" stroke="#d4f845" stroke-opacity="0.3" stroke-width="1.5"/>
+    <rect x="0" y="0" width="8" height="110" rx="4" fill="#d4f845"/>
+    <text x="30" y="36" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="1.5">01 // HEALTHCARE</text>
+    <text x="870" y="36" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">jopana.in ↗</text>
+    <text x="30" y="68" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="700">Jopana Home Healthcare</text>
+    <text x="30" y="94" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">Next.js · React Native · PostgreSQL · Kysely · AWS S3  |  500+ MAU</text>
+  </g>
+  <g transform="translate(0, 128)">
+    <rect width="900" height="110" rx="14" fill="#0d0e12" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5"/>
+    <rect x="0" y="0" width="8" height="110" rx="4" fill="#d4f845"/>
+    <text x="30" y="36" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="1.5">02 // DIAGNOSTICS</text>
+    <text x="870" y="36" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">hospilab.in ↗</text>
+    <text x="30" y="68" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="700">Hospilab Diagnostics Portal</text>
+    <text x="30" y="94" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">MongoDB · Express · React · Node · Docker  |  500+ Orders/Mo</text>
+  </g>
+  <g transform="translate(0, 256)">
+    <rect width="900" height="110" rx="14" fill="#0d0e12" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5"/>
+    <rect x="0" y="0" width="8" height="110" rx="4" fill="#d4f845"/>
+    <text x="30" y="36" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="1.5">03 // EDTECH</text>
+    <text x="870" y="36" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">jopanaedutech.com ↗</text>
+    <text x="30" y="68" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="700">Jopana Academy</text>
+    <text x="30" y="94" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">Next.js · TypeScript · PostgreSQL · REST APIs  |  15+ Modules</text>
+  </g>
 </svg>

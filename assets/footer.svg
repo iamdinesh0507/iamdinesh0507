@@ -1,5 +1,6 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 128" width="760" height="128">
-  <rect width="760" height="128" rx="16" fill="#0d0e12" stroke="#d4f845" stroke-width="2"/>
-  <text x="32" y="66"  fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="42" font-weight="900">DINESH N<tspan fill="#d4f845">.</tspan></text>
-  <text x="32" y="104" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">BUILT FOR PRODUCTION · 2026</text>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 104" width="900" height="104">
+  <rect width="900" height="104" rx="14" fill="#0b0c0e" stroke="#d4f845" stroke-opacity="0.3" stroke-width="1.5"/>
+  <text x="32" y="54" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="800">DINESH N<tspan fill="#d4f845">.</tspan></text>
+  <text x="32" y="82" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5">ENGINEERING SOFTWARE THAT HOLDS UP IN PRODUCTION</text>
+  <text x="868" y="60" text-anchor="end" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="2">2026 // BLR</text>
 </svg>

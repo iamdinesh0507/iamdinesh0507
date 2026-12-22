@@ -1,14 +1,16 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 236" width="760" height="236">
-  <rect x="0"   y="0"   width="370" height="108" rx="16" fill="#0d0e12" stroke="#d4f845" stroke-opacity="0.35" stroke-width="2"/>
-  <text x="185" y="56"  text-anchor="middle" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="48" font-weight="900">500+</text>
-  <text x="185" y="90"  text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">MAU &amp; ORDERS/MO</text>
-  <rect x="390" y="0"   width="370" height="108" rx="16" fill="#0d0e12" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
-  <text x="575" y="56"  text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="48" font-weight="900">35+</text>
-  <text x="575" y="90"  text-anchor="middle" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">REST APIS</text>
-  <rect x="0"   y="128" width="370" height="108" rx="16" fill="#0d0e12" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
-  <text x="185" y="184" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="48" font-weight="900">-30%</text>
-  <text x="185" y="218" text-anchor="middle" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">API LATENCY</text>
-  <rect x="390" y="128" width="370" height="108" rx="16" fill="#0d0e12" stroke="#d4f845" stroke-opacity="0.35" stroke-width="2"/>
-  <text x="575" y="184" text-anchor="middle" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="48" font-weight="900">-40%</text>
-  <text x="575" y="218" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">FEWER FETCHES</text>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140" width="900" height="140">
+  <rect width="900" height="140" rx="14" fill="#0d0e12" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <text x="112" y="70" text-anchor="middle" fill="#d4f845" font-size="42" font-weight="800">500+</text>
+    <text x="112" y="106" text-anchor="middle" fill="#e4e4e7" font-size="14" font-weight="600">MAU &amp; ORDERS</text>
+    <line x1="225" y1="24" x2="225" y2="116" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="337" y="70" text-anchor="middle" fill="#ffffff" font-size="42" font-weight="800">35+</text>
+    <text x="337" y="106" text-anchor="middle" fill="#e4e4e7" font-size="14" font-weight="600">REST APIS</text>
+    <line x1="450" y1="24" x2="450" y2="116" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="562" y="70" text-anchor="middle" fill="#d4f845" font-size="42" font-weight="800">-30%</text>
+    <text x="562" y="106" text-anchor="middle" fill="#e4e4e7" font-size="14" font-weight="600">API LATENCY</text>
+    <line x1="675" y1="24" x2="675" y2="116" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="787" y="70" text-anchor="middle" fill="#ffffff" font-size="42" font-weight="800">-40%</text>
+    <text x="787" y="106" text-anchor="middle" fill="#e4e4e7" font-size="14" font-weight="600">FEWER FETCHES</text>
+  </g>
 </svg>

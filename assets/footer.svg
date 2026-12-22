@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104">
+  <rect width="1200" height="104" rx="14" fill="#09090b" stroke="#ffffff" stroke-opacity="0.09"/>
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#d4f845" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="40" y="58" fill="#f4f3ef" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24" font-weight="600">
+    DINESH N<tspan fill="#d4f845">.</tspan>
+  </text>
+  <text x="40" y="82" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">
+    ENGINEERING SOFTWARE THAT HOLDS UP IN PRODUCTION
+  </text>
+  <text x="1160" y="62" text-anchor="end" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">
+    2026 // BENGALURU
+  </text>
+</svg>

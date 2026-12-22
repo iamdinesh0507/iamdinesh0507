@@ -1,39 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="1200" height="112">
-  <rect width="1200" height="112" rx="14" fill="#0b0b0d" stroke="#ffffff" stroke-opacity="0.1" />
-
-  
-  <circle cx="30" cy="26" r="5" fill="#27272a" />
-  <circle cx="48" cy="26" r="5" fill="#27272a" />
-  <circle cx="66" cy="26" r="5" fill="#d4f845" fill-opacity="0.8" />
-  <text x="90" y="30" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
-    SYSTEM // RUNTIME PROFILE
-  </text>
-
-  
-  <g fill="#d4f845">
-    <rect x="30" y="54" width="5" height="32" rx="2">
-      <animate attributeName="height" values="12;38;18;32;12" dur="2.1s" repeatCount="indefinite" />
-      <animate attributeName="y" values="70;52;64;56;70" dur="2.1s" repeatCount="indefinite" />
-    </rect>
-    <rect x="42" y="48" width="5" height="40" rx="2">
-      <animate attributeName="height" values="24;42;14;34;24" dur="1.7s" repeatCount="indefinite" />
-      <animate attributeName="y" values="62;48;70;54;62" dur="1.7s" repeatCount="indefinite" />
-    </rect>
-    <rect x="54" y="58" width="5" height="24" rx="2">
-      <animate attributeName="height" values="14;30;40;18;14" dur="2.3s" repeatCount="indefinite" />
-      <animate attributeName="y" values="68;58;50;66;68" dur="2.3s" repeatCount="indefinite" />
-    </rect>
-  </g>
-
-  <text x="84" y="64" fill="#f4f3ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">
-    &gt; shipping: healthcare marketplaces · diagnostic portals · edtech platforms
-  </text>
-  <text x="84" y="88" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
-    &gt; status: 500+ MAU · 35+ REST APIs · -30% latency · -40% redundant fetches
-  </text>
-
-  
-  <rect x="742" y="75" width="9" height="16" fill="#d4f845">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 164" width="760" height="164">
+  <rect width="760" height="164" rx="16" fill="#0d0e12" stroke="#d4f845" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="28" y="54" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="25" font-weight="700">&gt; Hospilab Technology · Bengaluru</text>
+  <text x="28" y="98" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="23" font-weight="700">&gt; Production apps, APIs &amp; mobile</text>
+  <text x="28" y="138" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">&gt; Zero-downtime SQL, auth &amp; cloud</text>
+  <rect x="442" y="118" width="14" height="24" fill="#d4f845">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 </svg>

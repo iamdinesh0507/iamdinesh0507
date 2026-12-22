@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 76" width="760" height="76">
+  <rect x="0"   y="4" width="178" height="68" rx="12" fill="#d4f845"/>
+  <text x="89"  y="46" text-anchor="middle" fill="#060607" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="800">PORTFOLIO ↗</text>
+  <rect x="194" y="4" width="178" height="68" rx="12" fill="#121318" stroke="#d4f845" stroke-width="2"/>
+  <text x="283" y="46" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">JOPANA</text>
+  <rect x="388" y="4" width="178" height="68" rx="12" fill="#121318" stroke="#d4f845" stroke-width="2"/>
+  <text x="477" y="46" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">HOSPILAB</text>
+  <rect x="582" y="4" width="178" height="68" rx="12" fill="#121318" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="671" y="46" text-anchor="middle" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">EMAIL</text>
+</svg>

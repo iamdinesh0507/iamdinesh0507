@@ -13,6 +13,11 @@
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1" />
     </pattern>
+
+    
+    <clipPath id="avatarClip">
+      <circle cx="0" cy="0" r="46" />
+    </clipPath>
   </defs>
 
   <rect width="1200" height="260" rx="18" fill="url(#bg)" />
@@ -46,14 +51,14 @@
 
   
   <g transform="translate(1065, 130)">
-    <circle r="68" fill="none" stroke="#d4f845" stroke-opacity="0.16" stroke-width="1" />
-    <circle r="54" fill="none" stroke="#d4f845" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="10 8">
+    <circle r="68" fill="none" stroke="#d4f845" stroke-opacity="0.18" stroke-width="1" />
+    <circle r="56" fill="none" stroke="#d4f845" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="10 8">
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite" />
     </circle>
-    <circle r="36" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="4 6">
-      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite" />
-    </circle>
-    <path d="M-14 0 H14 M0 -14 V14" stroke="#d4f845" stroke-width="1.8" />
+    <circle r="48" fill="#0d0d0f" stroke="#d4f845" stroke-opacity="0.35" stroke-width="1" />
+
+    
+    
   </g>
 
   <text x="60" y="216" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2.2">

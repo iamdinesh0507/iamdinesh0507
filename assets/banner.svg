@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060607" />
+      <stop offset="50%" stop-color="#0d1109" />
+      <stop offset="100%" stop-color="#060607" />
+    </linearGradient>
+    <linearGradient id="limeGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4f845" stop-opacity="0" />
+      <stop offset="50%" stop-color="#d4f845" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#d4f845" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bg)" />
+  <rect width="1200" height="260" rx="18" fill="url(#grid)" />
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.08" />
+
+  
+  <line x1="0" y1="0" x2="1200" y2="0" stroke="url(#limeGlow)" stroke-width="2">
+    <animate attributeName="y1" values="0;260;0" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="y2" values="0;260;0" dur="8s" repeatCount="indefinite" />
+  </line>
+
+  
+  <circle cx="64" cy="58" r="5" fill="#d4f845">
+    <animate attributeName="r" values="4;8;4" dur="2.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="84" y="63" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="3.5">
+    BENGALURU, IN  //  ONLINE  //  2026
+  </text>
+
+  
+  <text x="58" y="152" fill="#f4f3ef" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="78" font-weight="700" letter-spacing="-3">
+    DINESH N<tspan fill="#d4f845">.</tspan>
+  </text>
+
+  
+  <rect x="60" y="170" width="0" height="3" rx="1.5" fill="#d4f845">
+    <animate attributeName="width" values="0;380;380;0" keyTimes="0;0.35;0.85;1" dur="6s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <g transform="translate(1065, 130)">
+    <circle r="68" fill="none" stroke="#d4f845" stroke-opacity="0.16" stroke-width="1" />
+    <circle r="54" fill="none" stroke="#d4f845" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="10 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite" />
+    </circle>
+    <circle r="36" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="4 6">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite" />
+    </circle>
+    <path d="M-14 0 H14 M0 -14 V14" stroke="#d4f845" stroke-width="1.8" />
+  </g>
+
+  <text x="60" y="216" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2.2">
+    FULL STACK ENGINEER  ·  NEXT.JS  ·  REACT NATIVE  ·  NODE  ·  POSTGRESQL
+  </text>
+</svg>

@@ -1,61 +1,81 @@
-<div align="center">
-
-<!-- Editorial SVG Banner (crisp typography + subtle telemetry grid) -->
 <a href="https://dinesh-portfolio-seven-gilt.vercel.app/">
-  <img
-    width="100%"
-    alt="Dinesh N — Full Stack Software Engineer"
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:070708,50:0d0f0a,100:070708&height=185&section=header&text=DINESH%20N.&fontSize=58&fontColor=d4f845&fontAlignY=44&desc=SYSTEMS-MINDED%20FULL%20STACK%20ENGINEER%20%E2%80%A2%20BENGALURU%2C%20IN&descAlignY=73&descSize=13&descColor=a1a1aa"
-  />
+  <img src="./assets/banner.svg" width="100%" alt="Dinesh N — Full Stack Software Engineer" />
 </a>
 
 <br />
 
-<!-- Minimalist Pill Row -->
 <a href="https://dinesh-portfolio-seven-gilt.vercel.app/">
-  <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-d4f845?style=for-the-badge&labelColor=0d0d0f&color=d4f845" alt="Live Portfolio" />
+  <img src="./assets/terminal.svg" width="100%" alt="Runtime Telemetry" />
 </a>
-<a href="https://www.jopana.in/">
-  <img src="https://img.shields.io/badge/JOPANA-f4f3ef?style=for-the-badge&labelColor=141417&color=27272a" alt="Jopana" />
-</a>
-<a href="https://hospilab.in/">
-  <img src="https://img.shields.io/badge/HOSPILAB-f4f3ef?style=for-the-badge&labelColor=141417&color=27272a" alt="Hospilab" />
-</a>
-<a href="mailto:iamdinesh0507@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-d4f845?style=for-the-badge&labelColor=0d0d0f&color=18181b" alt="Email" />
-</a>
-
-</div>
 
 <br />
-
-> **Shipping durable web &amp; mobile architecture** across healthcare, diagnostics, and EdTech — TypeScript, Next.js, React Native, Node.js, PostgreSQL, and MongoDB.
 
 <table>
   <tr>
-    <td align="center" width="25%"><b>500+</b><br/><sub>MAU &amp; Lab Orders/Mo</sub></td>
-    <td align="center" width="25%"><b>35+</b><br/><sub>REST APIs Shipped</sub></td>
-    <td align="center" width="25%"><b>-30%</b><br/><sub>API Latency</sub></td>
-    <td align="center" width="25%"><b>-40%</b><br/><sub>Redundant Fetches</sub></td>
+    <td width="180" align="center" valign="middle">
+      <a href="https://dinesh-portfolio-seven-gilt.vercel.app/">
+        <img src="./assets/headshot.png" width="150" alt="Dinesh N" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h3>Dinesh N — Full Stack Software Engineer</h3>
+      <p>Building production healthcare marketplaces, diagnostic portals, and EdTech apps at <b>Hospilab Technology</b> (Bengaluru, India).</p>
+      <p>
+        <a href="https://dinesh-portfolio-seven-gilt.vercel.app/"><b>↗ LIVE PORTFOLIO</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://www.jopana.in/"><b>JOPANA</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://hospilab.in/"><b>HOSPILAB</b></a>
+        &nbsp;·&nbsp;
+        <a href="mailto:iamdinesh0507@gmail.com"><b>EMAIL</b></a>
+      </p>
+      <table>
+        <tr>
+          <td align="center"><code>500+</code><br/><sub>MAU / Orders</sub></td>
+          <td align="center"><code>35+</code><br/><sub>REST APIs</sub></td>
+          <td align="center"><code>-30%</code><br/><sub>API Latency</sub></td>
+          <td align="center"><code>-40%</code><br/><sub>Fewer Fetches</sub></td>
+        </tr>
+      </table>
+    </td>
   </tr>
 </table>
 
 <br />
 
-### Selected Systems
+### Production Systems
 
-| # | System | Architecture &amp; Scope | Link |
-| :- | :--- | :--- | :-: |
-| `01` | **Jopana Home Healthcare** | Consumer web, provider portal, admin &amp; mobile (`Next.js`, `React Native`, `PostgreSQL`, `Kysely`, `AWS S3`) | [Visit](https://www.jopana.in/) |
-| `02` | **Hospilab Diagnostics Portal** | Role-segregated lab workflows &amp; digital reports (`MongoDB`, `Express`, `React`, `Node.js`, `Docker`) | [Visit](https://hospilab.in/) |
-| `03` | **Jopana Academy** | Modular course delivery, onboarding &amp; payments (`Next.js`, `TypeScript`, `PostgreSQL`) | [Visit](https://jopanaedutech.com/) |
+<details open>
+<summary><b>01 / Jopana Home Healthcare</b> &nbsp;—&nbsp; <code>Next.js</code> <code>React Native</code> <code>PostgreSQL</code> <code>Kysely</code> <code>AWS S3</code></summary>
+<br/>
+Two-sided booking, live dispatch, OTP arrival verification, clinical notes, and payouts across four user roles supporting <b>500+ MAU</b>.
+<br/>
+<a href="https://www.jopana.in/"><b>Visit Live Site →</b></a>
+</details>
+
+<details>
+<summary><b>02 / Hospilab Diagnostics Portal</b> &nbsp;—&nbsp; <code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code> <code>Docker</code></summary>
+<br/>
+Role-segregated diagnostic scheduling, sample tracking, and digital report delivery handling <b>500+ monthly lab orders</b>.
+<br/>
+<a href="https://hospilab.in/"><b>Visit Live Site →</b></a>
+</details>
+
+<details>
+<summary><b>03 / Jopana Academy</b> &nbsp;—&nbsp; <code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>REST APIs</code></summary>
+<br/>
+Course delivery, onboarding, enrollment APIs, and payment workflows spanning <b>15+ modules</b>.
+<br/>
+<a href="https://jopanaedutech.com/"><b>Visit Live Site →</b></a>
+</details>
 
 <br />
 
-### Stack Index
+### Architecture Index
 
 ```text
-CLIENT    Next.js · React.js · React Native · Expo · Tailwind CSS · TanStack Query · Zustand
-SERVER    Node.js · Express.js · REST · OpenAPI · Zod · JWT / OAuth 2.0 · RBAC
-DATA      PostgreSQL · MongoDB · Supabase · Kysely
-SHIP & AI AWS (S3, EC2) · Docker · GitHub Actions · Vercel · Cloudinary · Claude Code · Copilot
+CLIENT     TypeScript · Next.js (App Router) · React.js · React Native · Expo · Tailwind CSS
+SERVER     Node.js · Express.js · REST · OpenAPI · Zod · JWT / OAuth 2.0 · RBAC
+DATABASE   PostgreSQL · MongoDB · Supabase · Kysely
+DELIVERY   AWS (S3, EC2) · Docker · GitHub Actions · Vercel · Cloudinary
+```

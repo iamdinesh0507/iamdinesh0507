@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+﻿<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#060607" />
@@ -62,6 +62,6 @@
   </g>
 
   <text x="60" y="216" fill="#d4f845" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2.2">
-    FULL STACK ENGINEER  ·  NEXT.JS  ·  REACT NATIVE  ·  NODE  ·  POSTGRESQL
+    FULL STACK ENGINEER  Â·  NEXT.JS  Â·  REACT NATIVE  Â·  NODE  Â·  POSTGRESQL
   </text>
 </svg>
